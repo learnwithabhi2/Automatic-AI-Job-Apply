@@ -1,0 +1,20 @@
+profile:
+  name: Abhishek Jha
+
+search:
+  keywords:
+    - DevOps Engineer
+    - Site Reliability Engineer
+    - Platform Engineer
+    - Cloud Engineer
+
+  locations:
+    - Remote
+    - Bengaluru
+    - Hyderabad
+    - Pune
+    - Noida
+
+easy_apply_only: true
+
+max_jobs: 50
